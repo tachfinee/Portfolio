@@ -153,22 +153,22 @@ export const SHARED_PROFILE = {
   phoneHref: 'tel:+212674676150',
   linkedinUrl: 'https://linkedin.com/in/tachfine-rachglou/',
   githubUrl: 'https://github.com/tachfinee',
-  portraitUrl: '/assets/aistudio/tachfine_e4ba78d5.png',
+  portraitUrl: `${import.meta.env.BASE_URL}assets/aistudio/tachfine_e4ba78d5.png`,
   year: '2026',
 } as const;
 
 const SHARED_PROJECT_ASSETS = {
   floradesk: {
-    image: '/assets/aistudio/floradesk_75976c20.png',
+    image: `${import.meta.env.BASE_URL}assets/aistudio/floradesk_75976c20.png`,
     githubUrl: 'https://github.com/tachfinee/FloraDesk',
     demoUrl: 'https://tachfinee.github.io/FloraDesk/',
   },
   youshop: {
-    image: '/assets/aistudio/youshop_6b12963f.png',
+    image: `${import.meta.env.BASE_URL}assets/aistudio/youshop_6b12963f.png`,
     githubUrl: 'https://github.com/tachfinee/YouShop',
   },
   plombexpress: {
-    image: '/assets/aistudio/plombexpress_0e8a76ed.png',
+    image: `${import.meta.env.BASE_URL}assets/aistudio/plombexpress_0e8a76ed.png`,
     githubUrl: 'https://github.com/tachfinee/PlombExpress',
     demoUrl: 'https://tachfinee.github.io/PlombExpress/',
   },
@@ -200,7 +200,7 @@ export const PORTFOLIO_CONTENT: Record<Language, LocalizedContent> = {
       title: 'Développeur Web Full Stack',
       location: 'Agadir, Maroc – Mobilité internationale',
       cityShort: 'Agadir, Maroc',
-      cvUrl: '/assets/aistudio/Tachfine-Rachglou-CV-Developpeur_30024191.pdf',
+      cvUrl: `${import.meta.env.BASE_URL}assets/aistudio/Tachfine-Rachglou-CV-Developpeur_30024191.pdf`,
       cvFileName: 'Tachfine-Rachglou-CV-Developpeur.pdf',
       portraitAlt: 'Portrait de Tachfine Rachglou, développeur Web Full Stack',
       heroHeadline:
@@ -508,7 +508,7 @@ export const PORTFOLIO_CONTENT: Record<Language, LocalizedContent> = {
       location: 'Agadir, Morocco – Open to international relocation',
       cityShort: 'Agadir, Morocco',
       cvUrl:
-        '/assets/aistudio/Tachfine-Rachglou-CV-Full-Stack-Developer_8d92cff8.pdf',
+        `${import.meta.env.BASE_URL}assets/aistudio/Tachfine-Rachglou-CV-Full-Stack-Developer_8d92cff8.pdf`,
       cvFileName: 'Tachfine-Rachglou-CV-Full-Stack-Developer.pdf',
       portraitAlt: 'Portrait of Tachfine Rachglou, Full-Stack Web Developer',
       heroHeadline:
